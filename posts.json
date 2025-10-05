@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "Harapan Mata Kuliah Basis Data Kedepannya",
+    "content": "Sebagai seorang mahasiswa, saya berharap mata kuliah Database bisa memberikan pemahaman yang nyata tentang bagaimana data disusun dan digunakan dalam sistem dunia nyata...",
+    "image": "https://bitlaunch.io/blog/content/images/2023/08/gaming-server.jpg",
+    "date": "2025-10-05",
+    "watermark": "Nzy_Zack"
+  },
+  {
+    "id": 2,
+    "title": "Apa Itu Basis Data?",
+    "content": "Database adalah kumpulan data terstruktur yang tersimpan dalam sistem komputer. Data ini bisa diakses, dikelola, dan dimanipulasi dengan mudah menggunakan perangkat lunak khusus bernama Database Management System (DBMS)...",
+    "image": "https://cdn.servermania.com/images/w_750,h_300,c_scale/f_webp,q_auto:best/v1681845907/blog/What-is-a-Game-Server-4/What-is-a-Game-Server-4.jpg",
+    "date": "2025-10-05",
+    "watermark": "Nzy_Zack"
+  },
+  {
+    "id": 3,
+    "title": "Apa Itu Conceptual Model?",
+    "content": "Conceptual Model adalah tahap paling awal di mana kita menentukan data apa saja yang penting (entitas) dan bagaimana data itu saling berhubungan (relasi)...",
+    "image": "https://www.easypc.io/wp-content/uploads/2023/12/img/game-hosts/cost/mmo-server.jpg",
+    "date": "2025-10-05",
+    "watermark": "Nzy_Zack"
+  },
+  {
+    "id": 4,
+    "title": "Apa itu Physical Model",
+    "content": "Physical Model menjelaskan tabel fisik, tipe data, index, struktur file, hingga cara data diakses oleh sistem. Dengan kata lain, ini blueprint teknis yang menjadikan rancangan konseptual bisa benar-benar berjalan di sistem nyata...",
+    "image": "https://computory.com/wp-content/uploads/2020/06/cpu-gaming-terbaik-2020.jpg",
+    "date": "2025-10-05",
+    "watermark": "Nzy_Zack"
+  }
+]

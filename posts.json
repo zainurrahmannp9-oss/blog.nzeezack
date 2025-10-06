@@ -31,4 +31,18 @@
     "date": "2025-10-05",
     "watermark": "Nzy_Zack"
   }
+  {"id": 5,
+    "title": "Tata Cara Installasi DBMS dan MySQL menggunakan Laragon",
+    "content": "<p>Link Video Tutorial: <a href='https://youtu.be/NKLUGB22DT0' target='_blank'>https://youtu.be/NKLUGB22DT0</a></p><p>Dalam model ERD (Entity Relationship Diagram), entitas mewakili objek nyata atau konsep seperti mahasiswa, buku, atau produk, yang memiliki atribut sebagai ciri khasnya (misalnya ID, nama, alamat) dengan satu atribut utama sebagai primary key. Relasi menggambarkan hubungan antar entitas, seperti 1:1, 1:N, atau M:N, dan dapat memiliki atribut sendiri bila hubungan tersebut perlu dicatat dalam basis data...</p>...",
+    "image": "https://www.club386.com/wp-content/uploads/2022/10/msi-4090-feature-696x447.jpg",
+    "date": "2025-10-06",
+    "watermark": "Nzy_Zack"
+  },
+  {"id": 6,
+    "title": "Apa Itu Attribute, Entitas, dan Relasi dalam ERD?",
+    "content": "Dalam model ERD, entitas merepresentasikan objek nyata atau konsep relevan dalam basis data dan digambarkan sebagai persegi panjang. Setiap entitas memiliki atribut (elips) untuk menjelaskan cirinya, dengan satu atribut sebagai primary key. Relasi (belah ketupat) menunjukkan hubungan antar entitas, seperti 1:1, 1:N, atau M:N, dan dapat memiliki atribut sendiri. ERD digunakan untuk merancang struktur basis data konseptual agar entitas, atribut, dan relasi tersusun logis sebelum diterapkan secara fisik...",
+    "image": "https://www.club386.com/wp-content/uploads/2022/10/msi-4090-feature-696x447.jpg",
+    "date": "2025-10-06",
+    "watermark": "Nzy_Zack"
+  }
 ]
